@@ -1,7 +1,6 @@
 # model-router
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-model-router)](https://pypi.org/project/trysac-model-router/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-model-router)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u006-model-router/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u006-model-router/actions/workflows/ci.yml)
 
 Choose an LLM by cost, latency and quality rules over caller-supplied model profiles, with capability filters, explained exclusions and ordered fallback
@@ -18,10 +17,12 @@ explainable rule-based routing over plain data, with no dependencies.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-model-router
+pip install "git+https://github.com/Trysac/u006-model-router"
 # or
-uv add trysac-model-router
+uv add "git+https://github.com/Trysac/u006-model-router"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
